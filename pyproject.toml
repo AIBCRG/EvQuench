@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evquench"
+version = "1.0.0"
+description = "Physics-based event-camera simulator for observing thermal-shock fracture in ceramics"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Muhammad Hamza Zafar"},
+  {name = "Naureen Akhtar"},
+]
+dependencies = ["numpy>=1.24", "scipy>=1.11", "matplotlib>=3.7", "scikit-image>=0.21"]
+
+[tool.setuptools]
+packages = ["evquench"]

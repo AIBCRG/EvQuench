@@ -1,0 +1,20 @@
+# simulation data (large; regenerate with experiments/ or download the dataset)
+data/
+*.pkl
+*.npz
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

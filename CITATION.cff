@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EvQuench-Sim: a physics-based event-camera simulator for observing thermal-shock fracture in ceramics"
+type: software
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Zafar
+    given-names: Muhammad Hamza
+    affiliation: "Department of Engineering Sciences, University of Agder, Norway"
+  - family-names: Akhtar
+    given-names: Naureen
+    affiliation: "Department of Engineering Sciences, University of Agder, Norway"
+keywords:
+  - event camera
+  - neuromorphic vision
+  - thermal shock
+  - ceramics
+  - fracture
+  - radiation thermometry
+  - simulation
