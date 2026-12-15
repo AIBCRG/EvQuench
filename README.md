@@ -84,10 +84,6 @@ evquench/            simulator package
   analysis.py        thermometry, threshold calibration, crack detection, timing, metrics
 experiments/         scripts that produce every result
 examples/            minimal runnable example
-results/
-  raw/               result files (JSON) behind every table and figure
-  tables/            result tables (CSV)
-  figures/           figures (PNG)
 ```
 
 ## Data
