@@ -14,8 +14,6 @@ ceramic plate is quenched and cracks. It couples five physics modules:
 Every simulated event carries a ground-truth label (thermal, crack or noise). The full temperature field
 and every crack's initiation time and opening are known exactly.
 
-![EvQuench-Sim modules and outputs](results/figures/fig1_pipeline.png)
-
 ## Installation
 
 Requires Python 3.10 or later.
