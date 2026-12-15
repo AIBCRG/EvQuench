@@ -95,3 +95,8 @@ results/
 ## Data
 
 - **Included in this repository:** the final results (`results/raw/*.json`, `results/tables/*.csv`) and figures. These are enough to check every reported number without rerunning the simulations.
+
+## Authors
+
+- **Muhammad Hamza Zafar**, Department of Engineering Sciences, University of Agder, Norway
+- **Naureen Akhtar**, Department of Engineering Sciences, University of Agder, Norway
